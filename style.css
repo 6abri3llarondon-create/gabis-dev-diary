@@ -1,0 +1,142 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Verdana, sans-serif;
+    background-color: #fffaf3;
+    color: #35465b;
+}
+
+.hero {
+    max-width: 900px;
+    margin: 80px auto;
+    padding: 60px 24px;
+    text-align: center;
+    background-color: #e1eff8;
+    border: 2px dashed #9abbd6;
+    border-radius: 30px;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+}
+
+.botao {
+    display: inline-block;
+    padding: 14px 24px;
+    background-color: #d9c8f5;
+    border-radius: 24px;
+    color: #35465b;
+    text-decoration: none;
+}
+
+.descricao {
+    max-width: 900px;
+    margin: 80px auto;
+    padding: 60px 24px;
+    text-align: left;
+    text-decoration: none;
+}
+
+.projetos {
+    max-width: 900px;
+    margin: 10px auto;
+    padding: 24px;
+}
+
+.grid-projetos {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.card {
+    background-color: #fff;
+    padding: 24px;
+    border-top: 1px solid #d9c8f5;
+    border-radius: 20px;
+}
+
+.habilidades {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 24px;
+}
+
+.tecnologias {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.tecnologias span {
+    padding: 12px 20px;
+    border-radius: 20px;
+    background-color: #d9c8f5;
+}
+
+.cabecalho {
+    background-color: #fff;
+    border-bottom: 1px solid #d9c8f5;
+}
+
+.navbar {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.navbar a {
+    color: #35465b;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    color: #8562bf;
+}
+
+.logo {
+    font-weight: bold;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.imagem-projeto {
+    width: 100%;
+    max-height: 320px;
+    object-fit: contain;
+    border-radius: 16px;
+    background-color: #f1eafa;
+}
+
+.contato {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 40px 24px;
+    background-color: #e1eff8;
+    border-radius: 30px;
+    text-align: center;
+}
+
+.links-contato {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
